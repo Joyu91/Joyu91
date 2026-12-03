@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/joyu_banner.png" alt="Joyu91 banner - ethical hacking, networks and Python" width="100%"/>
+<img src="assets/joyu_banner.svg" alt="Joyu91 banner - ethical hacking, networks and Python" width="100%"/>
 
 <br/>
 
