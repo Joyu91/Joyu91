@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b16"/>
+      <stop offset="0.55" stop-color="#0c1730"/>
+      <stop offset="1" stop-color="#1a1038"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="78%" cy="45%" r="55%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#8b5cf6" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a5f3fc"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#halo)"/>
+
+  <!-- grid -->
+  <g stroke="#22d3ee" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 70H1200M0 140H1200M0 210H1200M0 280H1200M0 350H1200"/>
+    <path d="M100 0V420M200 0V420M300 0V420M400 0V420M500 0V420M600 0V420M700 0V420M800 0V420M900 0V420M1000 0V420M1100 0V420"/>
+  </g>
+
+  <!-- code rain -->
+  <g fill="#22d3ee" opacity="0.12" font-family="DejaVu Sans Mono, monospace" font-size="14">
+    <text x="30" y="52">$ whoami</text>
+    <text x="30" y="76">joyu91</text>
+    <text x="30" y="100">$ cat /etc/mood</text>
+    <text x="30" y="124">curious_cat</text>
+    <text x="1040" y="60">01001100</text>
+    <text x="1040" y="86">0xJOYU</text>
+    <text x="1040" y="112">ssh -v</text>
+    <text x="1040" y="138">nmap -sV</text>
+  </g>
+
+  <!-- terminal card -->
+  <rect x="48" y="170" width="470" height="180" rx="14" fill="#0b1220" stroke="#24324f" stroke-width="2"/>
+  <rect x="48" y="170" width="470" height="34" rx="14" fill="#121b2f"/>
+  <circle cx="74" cy="187" r="6" fill="#f87171"/>
+  <circle cx="94" cy="187" r="6" fill="#fbbf24"/>
+  <circle cx="114" cy="187" r="6" fill="#34d399"/>
+  <text x="140" y="192" fill="#93a4bf" font-family="DejaVu Sans Mono, monospace" font-size="13">joyu@lab:~$</text>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="15">
+    <text x="70" y="236" fill="#67e8f9">$ joyuscout scan --authorized</text>
+    <text x="70" y="264" fill="#c4b5fd">[+] headers · tls · cookies · paths</text>
+    <text x="70" y="292" fill="#c4b5fd">[+] php.net · nvd · osv · friends-of-php</text>
+    <text x="70" y="320" fill="#4ade80">[✓] non-destructive check complete</text>
+  </g>
+
+  <!-- title -->
+  <text x="48" y="92" fill="#e6edf7" font-family="DejaVu Sans Mono, monospace" font-size="52" font-weight="bold">Joyu91</text>
+  <text x="50" y="130" fill="#a5f3fc" font-family="DejaVu Sans Mono, monospace" font-size="20">Iván Vázquez López</text>
+  <text x="50" y="158" fill="#93a4bf" font-family="DejaVu Sans Mono, monospace" font-size="15">ethical hacking  ·  cats  ·  networks  ·  python</text>
+
+  <!-- cat hacker silhouette -->
+  <g transform="translate(790 70)">
+    <ellipse cx="150" cy="170" rx="130" ry="120" fill="#22d3ee" opacity="0.18" filter="url(#blur)"/>
+    <path d="M40 160l18-92 72 56h40l72-56 18 92c20 28 26 62 18 98-14 74-74 122-134 122s-120-48-134-122c-8-36-2-70 18-98z" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="3"/>
+    <path d="M58 78l12-66 62 50z" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="3"/>
+    <path d="M242 78l-12-66-62 50z" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="3"/>
+    <path d="M74 70l8-40 42 34z" fill="#f472b6" opacity="0.7"/>
+    <path d="M226 70l-8-40-42 34z" fill="#f472b6" opacity="0.7"/>
+    <g fill="url(#cyan)">
+      <path d="M88 158c18-18 44-18 60 0-16 22-44 22-60 0z"/>
+      <path d="M202 158c18-18 44-18 60 0-16 22-44 22-60 0z"/>
+    </g>
+    <ellipse cx="118" cy="159" rx="7" ry="13" fill="#070b16"/>
+    <ellipse cx="232" cy="159" rx="7" ry="13" fill="#070b16"/>
+    <path d="M155 205l12-10 12 10z" fill="#f472b6"/>
+    <path d="M167 208c-5 14-18 18-27 10M167 208c5 14 18 18 27 10" fill="none" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+    <path d="M90 250c0-70 50-124 110-124s110 54 110 124" fill="none" stroke="#8b5cf6" stroke-width="12" stroke-linecap="round"/>
+    <rect x="68" y="234" width="30" height="60" rx="12" fill="#8b5cf6"/>
+    <rect x="232" y="234" width="30" height="60" rx="12" fill="#8b5cf6"/>
+  </g>
+
+  <text x="1150" y="396" text-anchor="end" fill="#64748b" font-family="DejaVu Sans Mono, monospace" font-size="12">authorized use only · stay curious</text>
+</svg>
