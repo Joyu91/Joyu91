@@ -32,8 +32,8 @@
   <g fill="#22d3ee" opacity="0.12" font-family="DejaVu Sans Mono, monospace" font-size="14">
     <text x="30" y="52">$ whoami</text>
     <text x="30" y="76">joyu91</text>
-    <text x="30" y="100">$ cat /etc/mood</text>
-    <text x="30" y="124">curious_cat</text>
+    <text x="30" y="100">$ echo $MOOD</text>
+    <text x="30" y="124">curious_dev</text>
     <text x="1040" y="60">01001100</text>
     <text x="1040" y="86">0xJOYU</text>
     <text x="1040" y="112">ssh -v</text>
@@ -57,7 +57,7 @@
   <!-- title -->
   <text x="48" y="92" fill="#e6edf7" font-family="DejaVu Sans Mono, monospace" font-size="52" font-weight="bold">Joyu91</text>
   <text x="50" y="130" fill="#a5f3fc" font-family="DejaVu Sans Mono, monospace" font-size="20">Iván Vázquez López</text>
-  <text x="50" y="158" fill="#93a4bf" font-family="DejaVu Sans Mono, monospace" font-size="15">ethical hacking  ·  cats  ·  networks  ·  python</text>
+  <text x="50" y="158" fill="#93a4bf" font-family="DejaVu Sans Mono, monospace" font-size="15">ethical hacking  ·  networks  ·  python  ·  vibe coding</text>
 
   <!-- cat hacker silhouette -->
   <g transform="translate(790 70)">

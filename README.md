@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/joyu_banner.png" alt="Joyu91 banner - ethical hacking, cats and networks" width="100%"/>
+<img src="assets/joyu_banner.png" alt="Joyu91 banner - ethical hacking, networks and Python" width="100%"/>
 
 <br/>
 
@@ -8,19 +8,19 @@
 
 <h1>Joyu91 <span style="font-weight:normal; color:#93a4bf;">// Iván Vázquez López</span></h1>
 
-<b>Ethical hacking learner · Cat person · Cisco networks · Python security tooling</b>
+<b>Ethical hacking learner · Cisco networks · Python security tooling · Vibe coding</b>
 
 <p>
   <img alt="Status" src="https://img.shields.io/badge/Status-Learning%20%26%20Building-blueviolet"/>
   <img alt="Focus" src="https://img.shields.io/badge/Focus-Pentest%20%7C%20Networks%20%7C%20Python-orange"/>
   <img alt="OS" src="https://img.shields.io/badge/Lab-Kali%20Linux-557C94?logo=linux&logoColor=white"/>
   <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white"/>
-  <img alt="Cats" src="https://img.shields.io/badge/Cats-Approved-f472b6"/>
+  <img alt="Vibe coding" src="https://img.shields.io/badge/Vibe%20Coding-AI--assisted-8b5cf6"/>
   <a href="https://github.com/Joyu91/joyuscout"><img alt="JoyuScout stars" src="https://img.shields.io/github/stars/Joyu91/joyuscout?style=social"/></a>
   <a href="https://github.com/Joyu91"><img alt="Followers" src="https://img.shields.io/github/followers/Joyu91?style=social&label=Follow"/></a>
 </p>
 
-<sub>🐾 Powered by curiosity, terminal glow and a hooded cat who reads logs.</sub>
+<sub>⚡ Powered by curiosity, terminal glow and a lot of authorized labs.</sub>
 
 </div>
 
@@ -30,13 +30,14 @@
 
 ### Hi, I'm Iván (Joyu91)
 
-I'm learning ethical hacking one lab at a time. I like **cats** 🐱, **networks**, and turning what I practice into **small tools and clear documentation** that other people can reuse.
+I'm learning ethical hacking one lab at a time. I enjoy **networks**, **vibe coding** (AI-assisted prototyping), and turning what I practice into **small tools and clear documentation** that other people can reuse.
 
-I work on three fronts:
+I work on four fronts:
 
 - **Security labs & pentest documentation** — guided practice on Metasploitable3, non-destructive proof of concepts, and write-ups focused on remediation.
 - **Web / PHP security monitoring** — I built **JoyuScout**, a CLI that checks headers, TLS, cookies, sensitive paths and correlates CVE intel from public sources.
 - **Cisco networking** — VLANs, DHCP, inter-VLAN routing, ISP scenarios and Packet Tracer projects from my networking coursework and final project.
+- **Vibe coding & rapid prototyping** — I prototype with AI-assisted tools, then review, test and document the result before shipping.
 
 > **Rule #1:** authorized use only. I test systems I own or labs where I have explicit permission, and I rotate any credentials exposed during an exercise.
 
@@ -62,7 +63,7 @@ I documented an authorized privilege-escalation case in a PHP application: a low
 
 ### Toolkit & interests
 
-`Python` · `Kali Linux` · `Metasploitable3` · `Nmap` · `Burp-style web testing` · `PHP/web security` · `Cisco IOS` · `Packet Tracer` · `VLANs` · `DHCP` · `Reporting` · `CVE intel` · `Cats`
+`Python` · `Kali Linux` · `Metasploitable3` · `Nmap` · `Burp-style web testing` · `PHP/web security` · `Cisco IOS` · `Packet Tracer` · `VLANs` · `DHCP` · `Reporting` · `CVE intel` · `Vibe coding`
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Joyu91&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats"/>
@@ -76,9 +77,9 @@ I documented an authorized privilege-escalation case in a PHP application: a low
 - Writing clearer, reproducible pentest documentation.
 - Learning more about network segmentation and routing.
 
-### Cat corner 🐱
+### Fun corner ⚡
 
-> My spirit animal is a tuxedo cat in a hoodie: quiet, curious, and always watching the logs.
+> Fast prototypes, careful review, clear docs. That's the workflow.
 
 ### Get in touch
 
@@ -90,13 +91,14 @@ Open an **issue** or **pull request** in any repo — especially [JoyuScout](htt
 
 ### Hola, soy Iván (Joyu91)
 
-Estoy aprendiendo hacking ético poco a poco, a base de laboratorios. Me gustan los **gatos** 🐱, las **redes** y convertir lo que practico en **herramientas pequeñas y documentación clara** que otros puedan reutilizar.
+Estoy aprendiendo hacking ético poco a poco, a base de laboratorios. Disfruto de las **redes**, el **vibecoding** (prototipado asistido por IA) y convertir lo que practico en **herramientas pequeñas y documentación clara** que otros puedan reutilizar.
 
-Trabajo en tres frentes:
+Trabajo en cuatro frentes:
 
 - **Laboratorios de seguridad y documentación de pentest** — práctica guiada con Metasploitable3, pruebas no destructivas y reportes centrados en la remediación.
 - **Monitorización de seguridad web / PHP** — creé **JoyuScout**, una CLI que revisa cabeceras, TLS, cookies y archivos sensibles, y correlaciona información de CVE de fuentes públicas.
 - **Redes Cisco** — VLANs, DHCP, routing inter-VLAN, escenarios ISP y proyectos con Packet Tracer de mis estudios y trabajo final.
+- **Vibecoding y prototipado rápido** — prototipo con herramientas asistidas por IA y después reviso, pruebo y documento el resultado antes de publicarlo.
 
 > **Regla nº1:** solo uso autorizado. Pruebo sistemas propios o laboratorios con permiso explícito, y roto cualquier credencial que se exponga durante el ejercicio.
 
@@ -114,7 +116,7 @@ Documenté un caso autorizado de escalada de privilegios en una aplicación PHP:
 
 ### Herramientas e intereses
 
-`Python` · `Kali Linux` · `Metasploitable3` · `Nmap` · `testing web` · `seguridad PHP/web` · `Cisco IOS` · `Packet Tracer` · `VLANs` · `DHCP` · `reportes` · `inteligencia CVE` · `gatos`
+`Python` · `Kali Linux` · `Metasploitable3` · `Nmap` · `testing web` · `seguridad PHP/web` · `Cisco IOS` · `Packet Tracer` · `VLANs` · `DHCP` · `reportes` · `inteligencia CVE` · `vibecoding`
 
 ### Ahora mismo
 
@@ -123,9 +125,9 @@ Documenté un caso autorizado de escalada de privilegios en una aplicación PHP:
 - Escribiendo documentación de pentest más clara y reproducible.
 - Aprendiendo más sobre segmentación de redes y enrutamiento.
 
-### Rincón gato 🐱
+### Rincón curioso ⚡
 
-> Mi animal espiritual es un gato esmoquin con capucha: silencioso, curioso y siempre vigilando los logs.
+> Prototipos rápidos, revisión cuidadosa y documentación clara. Ese es el flujo.
 
 ### Contacto
 
@@ -135,6 +137,6 @@ Abre un **issue** o un **pull request** en cualquiera de mis repos, sobre todo e
 
 <div align="center">
 
-<sub>Built with ☕, cat hair and authorized permission only. · Iván Vázquez López / Joyu91</sub>
+<sub>Built with ☕, curiosity and authorized permission only. · Iván Vázquez López / Joyu91</sub>
 
 </div>
