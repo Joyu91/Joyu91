@@ -52,9 +52,11 @@ I work on four fronts:
 ### Featured repositories
 
 <div align="center">
-  <a href="https://github.com/Joyu91/joyuscout"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Joyu91&repo=joyuscout&theme=tokyonight&show_owner=false" alt="joyuscout pinned"/></a>
-  <a href="https://github.com/Joyu91/pentest"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Joyu91&repo=pentest&theme=tokyonight&show_owner=false" alt="pentest pinned"/></a>
-  <a href="https://github.com/Joyu91/poyectos_cisco"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Joyu91&repo=poyectos_cisco&theme=tokyonight&show_owner=false" alt="poyectos_cisco pinned"/></a>
+  <a href="https://github.com/Joyu91/joyuscout"><img src="assets/card_joyuscout.png" width="48%" alt="JoyuScout project card"/></a>
+  <a href="https://github.com/Joyu91/pentest"><img src="assets/card_pentest.png" width="48%" alt="pentest project card"/></a>
+</div>
+<div align="center">
+  <a href="https://github.com/Joyu91/poyectos_cisco"><img src="assets/card_poyectos_cisco.png" width="48%" alt="poyectos_cisco project card"/></a>
 </div>
 
 ### Lab highlight
@@ -66,8 +68,8 @@ I documented an authorized privilege-escalation case in a PHP application: a low
 `Python` · `Kali Linux` · `Metasploitable3` · `Nmap` · `Burp-style web testing` · `PHP/web security` · `Cisco IOS` · `Packet Tracer` · `VLANs` · `DHCP` · `Reporting` · `CVE intel` · `Vibe coding`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Joyu91&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joyu91&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img src="assets/card_stats.png" width="48%" alt="GitHub stats for Joyu91"/>
+  <img src="assets/card_toolkit.png" width="48%" alt="Toolkit: Python, Kali Linux, Nmap, PHP/web security, Cisco IOS, Packet Tracer, Git, Bash and Vibe coding"/>
 </div>
 
 ### Currently
